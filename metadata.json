@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Manajemen Pendidikan",
+  "description": "Sistem Manajemen Pendidikan berbasis multi-peran untuk manajemen santri dan pelaporan rapor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
